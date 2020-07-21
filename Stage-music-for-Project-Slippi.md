@@ -7,6 +7,8 @@ When playing Super Smash Bros. Melee online with [Project Slippi](https://slippi
 
 ![Initial settings](https://i.imgur.com/4UGrHr6.png)
 
+> If you would like to use this for unmodified versions of Melee, please skip to step 4.
+
 3. Click or use the scroll wheel to change Slippi from `Off` to `Rollback/Netplay` mode.
 
 ![Slippi settings](https://i.imgur.com/q7MzIBx.png)
