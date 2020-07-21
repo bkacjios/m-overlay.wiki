@@ -1,5 +1,7 @@
 When playing Super Smash Bros. Melee online with [Project Slippi](https://slippi.gg/), you will find that music has been disabled. This program, despite being a controller input viewer, has a feature specifically designed to bring back music for Super Smash Bros. Melee and customize it however you want.
 
+Since the program is reading directly from the games memory, it is able to see what stage you are currently playing on and play music accordingly.
+
 ***
 
 1. [Download the latest release](https://github.com/bkacjios/m-overlay/releases)
