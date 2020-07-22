@@ -26,5 +26,5 @@ Since the program is reading directly from the games memory, it is able to see w
 
 ![Stage music directories](https://i.imgur.com/gGhKq3K.png)
 
-7. Place any `.mp3` `.ogg` or `.wav` files in the corresponding stage folder you want the song to play on.
+7. Place any `.mp3` `.ogg` or `.wav` files in the corresponding stage folder you want the song to play on. You can also place songs in the `All` folder to have that song be played on ANY stage.
 8. Open Dolphin and launch Melee while keeping `M'Overlay` running in the background and enjoy your music!
