@@ -8,7 +8,7 @@ If you run the `.love` file as root input display will work, but you will lose m
 
 # libcap.so bluescreen
 
-If you encounter a blue screen with a `libcap.so: cannot open shared object file: No Such file or directory`, please install libcap through your distributions package manager.
+If you encounter a blue screen with a `libcap.so: cannot open shared object file: No Such file or directory`, please install libcap through your distributions package manager. This library is used to check if the program has access the ptrace capabilities that were set in the section above.
 
 Debian/Ubuntu
 
