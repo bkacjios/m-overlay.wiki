@@ -7,7 +7,7 @@ Since the program is reading directly from the games memory, it is able to see w
 1. [Download the latest release](https://github.com/bkacjios/m-overlay/releases)
 2. Launch `M'Overlay` and press the `escape` key on your keyboard to open up the settings menu.
 
-![Initial settings](https://i.imgur.com/4UGrHr6.png)
+![Initial settings](https://i.imgur.com/GG1BEkC.png)
 
 > If you would like to use this for unmodified versions of Melee, please skip to step 4.
 
@@ -17,14 +17,16 @@ Since the program is reading directly from the games memory, it is able to see w
 
 > NOTE: This setting will **BREAK** automatic game detection by forcing `M'Overlay` into `Melee` mode. If you would like to use the input display for another game at any point, please turn this setting back to `Off`.
 
-4. Enable `Stage music` under Melee settings.
+4. Enable `Music` under Melee settings.
 
-![Stage music](https://i.imgur.com/p8aG3NK.png)
+![music](https://i.imgur.com/W1ni8tW.png)
 
 5. On the bottom left, click `Open config directory` to open the location on your computer where `M'Overlay` saves its config file and will store the stage music.
-6. Open the `Stage Music` folder. You will see a set of folder names that match the names of all of Melee's stages.
+6. Open the `Melee` folder. You will see a set of folder names like `Menu Music` `Series Music` and `Stage Music`
+    * Any songs placed in Menu Music will play on the menus, such as the CSS and SSS.
+    * Inside the Stage Music folder is a set of folders for each stage in melee. Place any music you want to play on a specific stage in the corresponding folder.
+    * Inside the Series Music folder is a set of folders for each represented game series that has a stage.
+        * For example, any music you put in `Melee/Series Music/Pokémon` will be played on both `Pokémon Stadium` and `Poké Floats`
 
-![Stage music directories](https://i.imgur.com/gGhKq3K.png)
-
-7. Place any `.mp3` `.ogg` or `.wav` files in the corresponding stage folder you want the song to play on. You can also place songs in the `All` folder to have that song be played on ANY stage.
+7. Place any `.mp3` `.ogg` `.wav` or `.flac` files in the corresponding folders for when you want that song to play.
 8. Open Dolphin and launch Melee while keeping `M'Overlay` running in the background and enjoy your music!
