@@ -19,6 +19,6 @@
 
 | Melee | Description |
 |---------------|------------|
-| Stage music | When enabled, it will play any `.mp3` `.ogg` or `.wav` files in `%APPDATA%/m-overlay/Stage Music` for the given stage currently being played. |
-| Loop stage song | When enabled alongside `Stage music`, the song that has been randomly selected for a given stage will loop continuously until the end of the match, rather than moving onto the next track in the list. |
+| Music | When enabled, it will play any `.mp3` `.ogg` or `.wav` files in `%APPDATA%/m-overlay/Melee` for the current state of the game. |
+| <ol><li>Playlist mode</li><li>Loop menu</li><li>Loop stage</li><li>Loop all</li></ol> | *This setting is only available when `Music` is enabled* <ul><li>**Playlist mode**: When a song ends, it will play another song in a random order. Each time a track is played, it will reorder the playlist in such a way that the next few songs will always be played in a random order.</li><li>**Loop menu**: Will play one random song on a loop when in menu system.</li><li>**Loop stage**: Will play one random song on loop when playing on a stage.</li><li>**Loop all**: Will play one random song on a loop when in the menu system or playing on a stage.</li></ul> |
 | Music Volume | The volume of the music player. |
