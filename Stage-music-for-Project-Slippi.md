@@ -23,9 +23,9 @@ Since the program is reading directly from the games memory, it is able to see w
 
 5. On the bottom left, click `Open config directory` to open the location on your computer where `M'Overlay` saves its config file and will store the stage music.
 6. Open the `Melee` folder. You will see a set of folder names like `Menu Music` `Series Music` and `Stage Music`
-    * Any songs placed in Menu Music will play on the menus, such as the CSS and SSS.
-    * Inside the Stage Music folder is a set of folders for each stage in melee. Place any music you want to play on a specific stage in the corresponding folder.
-    * Inside the Series Music folder is a set of folders for each represented game series that has a stage.
+    * Any songs placed in `Menu Music` will play on the menus, such as the CSS and SSS.
+    * Inside the `Stage Music` folder is a set of folders for each stage in melee. Place any music you want to play on a specific stage in the corresponding folder.
+    * Inside the `Series Music` folder is a set of folders for each represented game series that has a stage.
         * For example, any music you put in `Melee/Series Music/Pokémon` will be played on both `Pokémon Stadium` and `Poké Floats`
 
 7. Place any `.mp3` `.ogg` `.wav` or `.flac` files in the corresponding folders for when you want that song to play.
