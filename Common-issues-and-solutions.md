@@ -15,3 +15,10 @@ Here is a list of all the exe names the program will detect.
 2. `dolphin-emu-qt2`
 3. `dolphin-emu-wx`
 4. `AppRun`
+
+
+***
+
+### The overlay detects a game without a game being open.
+
+* Some third party overlays inject stuff into Doplhin, causing the detection system used for detecting the gamecube memory space to get confused and detect the wrong thing. Please try disabling any overlay or recording software, that is running in the background, and that isn't OBS.
