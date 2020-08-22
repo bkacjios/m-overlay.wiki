@@ -11,4 +11,4 @@ and be sure to check "Allow Transparency"
 
 Linux currently doesn't have a "Game Capture" so you will have to use a normal Window Capture instead. To get somewhat decent transparency, I recommend applying a "Color Key" filter and setting the "Key Color Type" to black.
 
-![Linux OBS Settings](https://i.imgur.com/ok20wXN.png)
+![Linux OBS Settings](https://i.imgur.com/FuB3EH0.png)
