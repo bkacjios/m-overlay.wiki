@@ -11,10 +11,15 @@ Here is a list of all the exe names the program will detect.
 4. `DolphinQt2.exe`
 
 **Linux**
-1. `dolphin-emu`
-2. `dolphin-emu-qt2`
-3. `dolphin-emu-wx`
-4. `AppRun`
+1. `AppRun`
+2. `dolphin-emu`
+3. `dolphin-emu-qt2`
+4. `dolphin-emu-wx`
+5. `launch-fm`
+6. `slippi-r18-netplay`
+7. `slippi-r16-netplay`
+8. `slippi-r11-netplay`
+9. `slippi-r10-netplay`
 
 
 ***
