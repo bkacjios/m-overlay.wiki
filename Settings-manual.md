@@ -6,6 +6,7 @@
 |---------------|------------|
 | Port in title | Displays the port number currently being displayed in the title bar of the application |
 | Always show port | Will always display the port number currently being displayed in the bottom left portion of the overlay window |
+| High-contrast | Makes all buttons, joysticks, and analog sliders have a solid black background |
 | Hide D-PAD | Disables the D-PAD in the overlay |
 | Debug console | Opens a console window with debug text for troubleshooting issues (Windows only) |
 | Transparency | Adjusts how transparent the background of overlay is when captured with [OBS](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup) |
