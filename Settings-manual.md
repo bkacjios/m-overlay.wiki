@@ -14,7 +14,7 @@
 | Slippi | Description |
 |---------------|------------|
 | <ol><li>Off</li><li>Rollback/Netplay</li><li>Replay/Mirror</li></ol> | <ul><li>When set to Rollback/Netplay, the overlay will be forced into `Super Smash Bros. Melee` mode, breaking automatic game detection and enabling extra features such as `Auto detect port`</li><li>When set to Replay/Mirror mode, the overlay will be able to display a players inputs when watching a replay or mirroring from a Wii console using [Slippi Desktop App](https://github.com/project-slippi/slippi-desktop-app/releases)</li></ul> |
-| Auto detect port | When enabled and playing Unranked netplay using [Project Slippi](https://slippi.gg/), this option will automatically change the port to whatever port you have been randomly assigned between matches. |
+| ~~Auto detect port~~ **(Removed in 1.7.4)** | This option is now always on when in `Replay/Mirror` mode. ~~When enabled and playing Unranked netplay using [Project Slippi](https://slippi.gg/), this option will automatically change the port to whatever port you have been randomly assigned between matches.~~ |
 
 
 
