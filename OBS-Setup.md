@@ -9,7 +9,7 @@ and be sure to check "Allow Transparency"
 
 ### Linux
 
-Linux currently doesn't have a "Game Capture" so you will have to use a normal Window Capture instead. To get somewhat decent transparency, I recommend applying a "Chroma Key" filter and setting the "Key Color Type" to Magenta.
+Linux currently doesn't have a "Game Capture" so you will have to use a normal Window Capture instead. To get somewhat decent transparency, I recommend applying a "Color Key" filter and setting the "Key Color Type" to "Custom Color" and setting the color value to `#646464`
 
 Here are some settings you can use to minimize the color spilling.
-![Linux OBS Settings](https://i.imgur.com/P3rtGZo.png)
+![Linux OBS Settings](https://i.imgur.com/1Zr7FML.png)
