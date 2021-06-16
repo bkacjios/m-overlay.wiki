@@ -7,19 +7,19 @@ Since the program is reading directly from the games memory, it is able to see w
 1. [Download the latest release](https://github.com/bkacjios/m-overlay/releases)
 2. Launch `M'Overlay` and press the `escape` key on your keyboard to open up the settings menu.
 
-![Initial settings](https://i.imgur.com/GG1BEkC.png)
+![Initial settings](https://i.imgur.com/55soBlJ.png)
 
 > If you would like to use this for unmodified versions of Melee, please skip to step 4.
 
 3. Click or use the scroll wheel to change Slippi from `Off` to `Rollback/Netplay` mode.
 
-![Slippi settings](https://i.imgur.com/q7MzIBx.png)
+![Slippi settings](https://i.imgur.com/U3joYcu.png)
 
 > NOTE: This setting will **BREAK** automatic game detection by forcing `M'Overlay` into `Melee` mode. If you would like to use the input display for another game at any point, please turn this setting back to `Off`.
 
 4. Enable `Music` under Melee settings.
 
-![music](https://i.imgur.com/W1ni8tW.png)
+![music](https://i.imgur.com/pA6cx42.png)
 
 5. On the bottom left, click `Open config directory` to open the location on your computer where `M'Overlay` saves its config file and will store the stage music.
 6. Open the `Melee` folder. You will see a set of folder names like `Menu Music` `Series Music` and `Stage Music`
