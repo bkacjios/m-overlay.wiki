@@ -4,7 +4,7 @@ If you want to run this on linux, install [love2d 11.3](https://love2d.org/) via
 
 > NOTE: In order for the love to read dolphins memory you will need to set the love binary file to have ptrace access with `sudo setcap cap_sys_ptrace=eip /usr/bin/love`
 
-If you run the `.love` file as root the input display will work, however, you will lose music playback functionality.
+If you run the `.love` file as root the input display will work, however you will lose music playback functionality.
 
 # libcap.so bluescreen
 
