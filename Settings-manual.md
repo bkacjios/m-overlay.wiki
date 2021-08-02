@@ -9,7 +9,7 @@
 | High-contrast | Makes all buttons, joysticks, and analog sliders have a solid black background |
 | Hide D-PAD | Disables the D-PAD in the overlay |
 | Debug console | Opens a console window with debug text for troubleshooting issues (Windows only) |
-| Transparency | Adjusts how transparent the background of overlay is when captured with [OBS](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup) |
+| Transparency | Adjusts how transparent the background of overlay is when captured with OBS [Windows](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Windows) [Linux](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Linux) |
 
 | Slippi | Description |
 |---------------|------------|
