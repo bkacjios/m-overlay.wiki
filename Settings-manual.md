@@ -23,7 +23,7 @@
 | Melee | Description |
 |---------------|------------|
 | **Enable music** | When enabled, it will play any `.mp3` `.ogg` `.wav` or `flac` files in `%APPDATA%/m-overlay/Melee` for the current state of the game. |
-| **Loop on..** <ol><li>Menu</li><li>Stage (timed)</li><li>Stage (endless)</li></ol> | _By default, music will play in a random order, so when one song ends the next song will be played. Every time a song is played, the playlist will be reshuffled in a way so that the next songs are always in a random order._<br><br><ul><li>**Menu**: Will play one random song on a loop when in menu system.</li><li>**Stage (timed)**: Will play one random song on loop when playing on a stage **WITH A TIMER**.</li><li>**Stage (endless)**: Will play one random song on loop when playing on a stage **WITH NO TIMER**. (Training mode, endless melee, etc)</li></ul> |
+| **Loop on..** <ul><li>Menu</li><li>Stage (timed)</li><li>Stage (endless)</li></ul> | _By default, music will play in a random order, so when one song ends the next song will be played. Every time a song is played, the playlist will be reshuffled in a way so that the next songs are always in a random order._<br><br><ul><li>**Menu**: Will play one random song on a loop when in menu system.</li><li>**Stage (timed)**: Will play one random song on loop when playing on a stage **WITH A TIMER**.</li><li>**Stage (endless)**: Will play one random song on loop when playing on a stage **WITH NO TIMER**. (Training mode, endless melee, etc)</li></ul> |
 | Skip track combo | This button allows you to set a button combination on your controller to skip the current song.<br>*Defaults to **`L+D_RIGHT`**.*
 | Volume | The volume of the music player. |
 
