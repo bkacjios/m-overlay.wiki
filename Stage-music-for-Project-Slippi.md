@@ -6,13 +6,13 @@ Since the program is reading directly from the games memory, it is able to see w
 
 1. Download the latest release ([patch notes](https://github.com/bkacjios/m-overlay/releases))
 
-* Windows (x64)
-  - Installer: [m-overlay-x64-installer.exe](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64-installer.exe)
-  - Portable: [m-overlay-x64-portable.zip](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64-portable.zip)
-* Linux ([LÖVE 11.3](https://love2d.org/) - x64)
-  - Love2D: [m-overlay-x64.love](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64.love)
-* macOS
-  - [Currently unsupported and probably never will be](https://github.com/bkacjios/m-overlay/issues/97)
+    * Windows (x64)
+      - Installer: [m-overlay-x64-installer.exe](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64-installer.exe)
+      - Portable: [m-overlay-x64-portable.zip](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64-portable.zip)
+    * Linux ([LÖVE 11.3](https://love2d.org/) - x64)
+      - Love2D: [m-overlay-x64.love](https://github.com/bkacjios/m-overlay/releases/latest/download/m-overlay-x64.love)
+    * macOS
+      - [Currently unsupported and probably never will be](https://github.com/bkacjios/m-overlay/issues/97)
 
 2. Launch `M'Overlay` and press the `escape` key on your keyboard to open up the settings menu.
 
