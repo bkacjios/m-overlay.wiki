@@ -1,8 +1,10 @@
-### Settings
+## Settings
 
 *Here you can find a list of all the settings found in the `escape` menu and what they do.*
 
 ![Settings](https://i.imgur.com/r5UxLmn.gif)
+
+### General Tab
 
 | General | Description |
 |---------------|------------|
@@ -16,12 +18,16 @@
 | Background color | Use Transparency must be off for this option to be available. Allows us to set a custom background color for the application. Useful for setting a chroma-key on [Linux](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Linux) |
 | Debug console | Opens a console window with debug text for troubleshooting issues (Windows only) |
 
+### Melee Tab
+
 | Melee | Description |
 |---------------|------------|
 | **Enable music** | When enabled, it will play any `.mp3` `.ogg` `.wav` or `flac` files in `%APPDATA%/m-overlay/Melee` for the current state of the game. |
 | **Loop on..** <ol><li>Menu</li><li>Stage (timed)</li><li>Stage (endless)</li></ol> | *This setting is only available when `Music` is enabled*<br><br>By default, music will play in a random order, so when one song ends the next song will be played. Every time a song is played, the playlist will be reshuffled in a way so that the next songs are always in a random order.<br><br><ul><li>**Menu**: Will play one random song on a loop when in menu system.</li><li>**Stage (timed)**: Will play one random song on loop when playing on a stage **WITH A TIMER**.</li><li>**Stage (endless)**: Will play one random song on loop when playing on a stage **WITH NO TIMER**. (Training mode, endless melee, etc)</li></ul> |
 | Skip track combo | This button allows you to set a button combination on your controller to skip the current song.<br>*Defaults to **`L+D_RIGHT`**.*
 | Volume | The volume of the music player. |
+
+### Slippi Tab
 
 | Slippi | Description |
 |---------------|------------|
