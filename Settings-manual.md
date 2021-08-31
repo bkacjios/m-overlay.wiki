@@ -18,7 +18,7 @@
 
 | Slippi | Description |
 |---------------|------------|
-| <ol><li>Off</li><li>Rollback/Netplay</li><li>Replay/Mirror</li></ol> | <ul><li>When set to Rollback/Netplay, the overlay will be forced into `Super Smash Bros. Melee` mode, breaking automatic game detection and enabling extra features such as automatically detecting what port you are playing on.</li><li>When set to Replay/Mirror mode, the overlay will be able to display a players inputs when watching a replay or mirroring from a Wii console using [Slippi Desktop App](https://github.com/project-slippi/slippi-desktop-app/releases)</li></ul> |
+| <ol><li>Off: Other games</li><li>Melee: Rollback</li><li>Melee: Replay/Mirror</li></ol> | <ul><li>When set to `Melee: Rollback`, the overlay will be forced into `Super Smash Bros. Melee` mode, breaking automatic game detection and enabling extra features such as automatically detecting what port you are playing on.</li><li>When set to `Melee: Replay/Mirror` mode, the overlay will be able to display a players inputs when watching a replay or mirroring from a Wii console using [Slippi Desktop App](https://github.com/project-slippi/slippi-desktop-app/releases)</li></ul> |
 
 | Melee | Description |
 |---------------|------------|
