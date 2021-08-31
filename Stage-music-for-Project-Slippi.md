@@ -21,7 +21,8 @@ Since the program is reading directly from the games memory, it is able to see w
 
 ![Melee Settings](https://i.imgur.com/fbFf4pR.png)
 
-5. On the bottom left of the `General` tab, click `Open config directory` to open the location on your computer where `M'Overlay` saves its config file and will store the stage music.
+5. On the bottom left of the `General` tab, click `Open config directory` to open the location on your computer where `M'Overlay` saves its config file. This directory also contains the `Melee` folder, which is where you will store your music.
+
 6. Open the `Melee` folder. You will see a set of folder names like `Menu Music` `Series Music` and `Stage Music`
     * Any songs placed in `Menu Music` will play on the menus, such as the CSS and SSS.
     * Inside the `Stage Music` folder is a set of folders for each stage in melee. Place any music you want to play on a specific stage in the corresponding folder.
