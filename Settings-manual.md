@@ -9,19 +9,18 @@
 | Show D-PAD | Enables the D-PAD in the overlay |
 | Show Start | Enables the Start Button in the overlay |
 | High-contrast | Makes all buttons, joysticks, and analog sliders have a solid black background |
-| Transparency | Adjusts how transparent the background of overlay is when captured with OBS [Windows](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Windows) [Linux](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Linux) |
+| Use transparency (Windows only) | Enables a "transparent" background. Useful for when capturing with OBS Game capture on [Windows](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Windows)|
+| Transparency (Windows only) | Adjusts how transparent the background of overlay is when captured with OBS [Windows](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Windows) |
+| Background color | Use Transparency must be off for this option to be available. Allows us to set a custom background color for the application. Useful for setting a chroma-key on [Linux](https://github.com/bkacjios/m-overlay/wiki/OBS-Setup---Linux) |
 | Debug console | Opens a console window with debug text for troubleshooting issues (Windows only) |
 
 | Slippi | Description |
 |---------------|------------|
-| <ol><li>Off</li><li>Rollback/Netplay</li><li>Replay/Mirror</li></ol> | <ul><li>When set to Rollback/Netplay, the overlay will be forced into `Super Smash Bros. Melee` mode, breaking automatic game detection and enabling extra features such as `Auto detect port`</li><li>When set to Replay/Mirror mode, the overlay will be able to display a players inputs when watching a replay or mirroring from a Wii console using [Slippi Desktop App](https://github.com/project-slippi/slippi-desktop-app/releases)</li></ul> |
-| ~~Auto detect port~~ **(Removed in 1.7.4)** | This option is now always on when in `Replay/Mirror` mode. ~~When enabled and playing Unranked netplay using [Project Slippi](https://slippi.gg/), this option will automatically change the port to whatever port you have been randomly assigned between matches.~~ |
-
-
+| <ol><li>Off</li><li>Rollback/Netplay</li><li>Replay/Mirror</li></ol> | <ul><li>When set to Rollback/Netplay, the overlay will be forced into `Super Smash Bros. Melee` mode, breaking automatic game detection and enabling extra features such as automatically detecting what port you are playing on.</li><li>When set to Replay/Mirror mode, the overlay will be able to display a players inputs when watching a replay or mirroring from a Wii console using [Slippi Desktop App](https://github.com/project-slippi/slippi-desktop-app/releases)</li></ul> |
 
 | Melee | Description |
 |---------------|------------|
-| Music | When enabled, it will play any `.mp3` `.ogg` or `.wav` files in `%APPDATA%/m-overlay/Melee` for the current state of the game. |
-| <ol><li>Playlist mode</li><li>Loop menu</li><li>Loop stage</li><li>Loop all</li></ol> | *This setting is only available when `Music` is enabled* <ul><li>**Playlist mode**: When a song ends, it will play another song in a random order. Each time a track is played, it will reorder the playlist in such a way that the next few songs will always be played in a random order.</li><li>**Loop menu**: Will play one random song on a loop when in menu system.</li><li>**Loop stage**: Will play one random song on loop when playing on a stage.</li><li>**Loop all**: Will play one random song on a loop when in the menu system or playing on a stage.</li></ul> |
-| Skip music button | This button allows you to set a button combination on your controller to skip the current song.<br>*Defaults to **`D_DOWN`**.*
-| Music Volume | The volume of the music player. |
+| **Enable music** | When enabled, it will play any `.mp3` `.ogg` `.wav` or `flac` files in `%APPDATA%/m-overlay/Melee` for the current state of the game. |
+| **Loop on..** <ol><li>Menu</li><li>Stage (timed)</li><li>Stage (endless)</li></ol> | *This setting is only available when `Music` is enabled*<br><br>By default, music will play in a random order, so when one song ends the next song will be played. Every time a song is played, the playlist will be reshuffled in a way so that the next songs are always in a random order.<br><br><ul><li>**Menu**: Will play one random song on a loop when in menu system.</li><li>**Stage (timed)**: Will play one random song on loop when playing on a stage **WITH A TIMER**.</li><li>**Stage (endless)**: Will play one random song on loop when playing on a stage **WITH NO TIMER**. (Training mode, endless melee, etc)</li></ul> |
+| Skip track combo | This button allows you to set a button combination on your controller to skip the current song.<br>*Defaults to **`L+D_RIGHT`**.*
+| Volume | The volume of the music player. |
