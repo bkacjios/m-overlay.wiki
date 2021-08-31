@@ -2,6 +2,8 @@
 
 *Here you can find a list of all the settings found in the `escape` menu and what they do.*
 
+![Settings](https://i.imgur.com/r5UxLmn.gif)
+
 | General | Description |
 |---------------|------------|
 | Port in title | Displays the port number currently being displayed in the title bar of the application |
