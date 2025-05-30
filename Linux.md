@@ -8,7 +8,7 @@ If you run the `.love` file as root the input display will work, however you wil
 
 # ssl.core bluescreen
 
-A blue screen mentioning module `ssl.core` not found means you need to install `lua51-sec`
+A blue screen mentioning module `ssl.core` not found means you need to install [luasec](https://github.com/lunarmodules/luasec).
 
 Debian/Ubuntu
 
