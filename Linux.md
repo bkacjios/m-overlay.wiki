@@ -6,6 +6,18 @@ If you want to run this on linux, install [love2d 11.3](https://love2d.org/) via
 
 If you run the `.love` file as root the input display will work, however you will lose music playback functionality.
 
+# ssl.core bluescreen
+
+A blue screen mentioning module `ssl.core` not found means you need to install `lua51-sec`
+
+Debian/Ubuntu
+
+`sudo apt-get install lua-sec`
+
+Arch Linux
+
+`sudo pacman -S lua51-sec`
+
 # libcap.so bluescreen
 
 If you encounter a blue screen with a `libcap.so: cannot open shared object file: No Such file or directory`, please install libcap through your distributions package manager. This library is used to check if the program has access the ptrace capabilities that were set in the section above.
